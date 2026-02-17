@@ -1,0 +1,618 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D63FEFC72F45221D00012CBB /* macVideoPlayerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D63FEFC62F45221D00012CBB /* macVideoPlayerApp.swift */; };
+		D63FEFC92F45221D00012CBB /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D63FEFC82F45221D00012CBB /* ContentView.swift */; };
+		D63FEFCB2F45222100012CBB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D63FEFCA2F45222100012CBB /* Assets.xcassets */; };
+		D63FEFCE2F45222100012CBB /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D63FEFCD2F45222100012CBB /* Preview Assets.xcassets */; };
+		D63FEFD92F45222100012CBB /* macVideoPlayerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D63FEFD82F45222100012CBB /* macVideoPlayerTests.swift */; };
+		D63FEFE32F45222100012CBB /* macVideoPlayerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D63FEFE22F45222100012CBB /* macVideoPlayerUITests.swift */; };
+		D63FEFE52F45222100012CBB /* macVideoPlayerUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D63FEFE42F45222100012CBB /* macVideoPlayerUITestsLaunchTests.swift */; };
+		D63FEFF32F45223900012CBB /* VideoEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = D63FEFF22F45223900012CBB /* VideoEngine.swift */; };
+		D63FEFF62F45225C00012CBB /* VideoPlayerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D63FEFF52F45225C00012CBB /* VideoPlayerViewModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D63FEFD52F45222100012CBB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D63FEFBB2F45221D00012CBB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D63FEFC22F45221D00012CBB;
+			remoteInfo = macVideoPlayer;
+		};
+		D63FEFDF2F45222100012CBB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D63FEFBB2F45221D00012CBB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D63FEFC22F45221D00012CBB;
+			remoteInfo = macVideoPlayer;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		D63FEFC32F45221D00012CBB /* macVideoPlayer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = macVideoPlayer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D63FEFC62F45221D00012CBB /* macVideoPlayerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = macVideoPlayerApp.swift; sourceTree = "<group>"; };
+		D63FEFC82F45221D00012CBB /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		D63FEFCA2F45222100012CBB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D63FEFCD2F45222100012CBB /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		D63FEFCF2F45222100012CBB /* macVideoPlayer.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = macVideoPlayer.entitlements; sourceTree = "<group>"; };
+		D63FEFD42F45222100012CBB /* macVideoPlayerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = macVideoPlayerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D63FEFD82F45222100012CBB /* macVideoPlayerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = macVideoPlayerTests.swift; sourceTree = "<group>"; };
+		D63FEFDE2F45222100012CBB /* macVideoPlayerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = macVideoPlayerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D63FEFE22F45222100012CBB /* macVideoPlayerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = macVideoPlayerUITests.swift; sourceTree = "<group>"; };
+		D63FEFE42F45222100012CBB /* macVideoPlayerUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = macVideoPlayerUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		D63FEFF22F45223900012CBB /* VideoEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoEngine.swift; sourceTree = "<group>"; };
+		D63FEFF52F45225C00012CBB /* VideoPlayerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoPlayerViewModel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D63FEFC02F45221D00012CBB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D63FEFD12F45222100012CBB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D63FEFDB2F45222100012CBB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D63FEFBA2F45221D00012CBB = {
+			isa = PBXGroup;
+			children = (
+				D63FEFC52F45221D00012CBB /* macVideoPlayer */,
+				D63FEFD72F45222100012CBB /* macVideoPlayerTests */,
+				D63FEFE12F45222100012CBB /* macVideoPlayerUITests */,
+				D63FEFC42F45221D00012CBB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D63FEFC42F45221D00012CBB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D63FEFC32F45221D00012CBB /* macVideoPlayer.app */,
+				D63FEFD42F45222100012CBB /* macVideoPlayerTests.xctest */,
+				D63FEFDE2F45222100012CBB /* macVideoPlayerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D63FEFC52F45221D00012CBB /* macVideoPlayer */ = {
+			isa = PBXGroup;
+			children = (
+				D63FEFF72F45237C00012CBB /* View */,
+				D63FEFF42F45224800012CBB /* ViewModel */,
+				D63FEFF12F45222C00012CBB /* Service */,
+				D63FEFC62F45221D00012CBB /* macVideoPlayerApp.swift */,
+				D63FEFCA2F45222100012CBB /* Assets.xcassets */,
+				D63FEFCF2F45222100012CBB /* macVideoPlayer.entitlements */,
+				D63FEFCC2F45222100012CBB /* Preview Content */,
+			);
+			path = macVideoPlayer;
+			sourceTree = "<group>";
+		};
+		D63FEFCC2F45222100012CBB /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				D63FEFCD2F45222100012CBB /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		D63FEFD72F45222100012CBB /* macVideoPlayerTests */ = {
+			isa = PBXGroup;
+			children = (
+				D63FEFD82F45222100012CBB /* macVideoPlayerTests.swift */,
+			);
+			path = macVideoPlayerTests;
+			sourceTree = "<group>";
+		};
+		D63FEFE12F45222100012CBB /* macVideoPlayerUITests */ = {
+			isa = PBXGroup;
+			children = (
+				D63FEFE22F45222100012CBB /* macVideoPlayerUITests.swift */,
+				D63FEFE42F45222100012CBB /* macVideoPlayerUITestsLaunchTests.swift */,
+			);
+			path = macVideoPlayerUITests;
+			sourceTree = "<group>";
+		};
+		D63FEFF12F45222C00012CBB /* Service */ = {
+			isa = PBXGroup;
+			children = (
+				D63FEFF22F45223900012CBB /* VideoEngine.swift */,
+			);
+			path = Service;
+			sourceTree = "<group>";
+		};
+		D63FEFF42F45224800012CBB /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				D63FEFF52F45225C00012CBB /* VideoPlayerViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		D63FEFF72F45237C00012CBB /* View */ = {
+			isa = PBXGroup;
+			children = (
+				D63FEFC82F45221D00012CBB /* ContentView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D63FEFC22F45221D00012CBB /* macVideoPlayer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D63FEFE82F45222100012CBB /* Build configuration list for PBXNativeTarget "macVideoPlayer" */;
+			buildPhases = (
+				D63FEFBF2F45221D00012CBB /* Sources */,
+				D63FEFC02F45221D00012CBB /* Frameworks */,
+				D63FEFC12F45221D00012CBB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = macVideoPlayer;
+			productName = macVideoPlayer;
+			productReference = D63FEFC32F45221D00012CBB /* macVideoPlayer.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D63FEFD32F45222100012CBB /* macVideoPlayerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D63FEFEB2F45222100012CBB /* Build configuration list for PBXNativeTarget "macVideoPlayerTests" */;
+			buildPhases = (
+				D63FEFD02F45222100012CBB /* Sources */,
+				D63FEFD12F45222100012CBB /* Frameworks */,
+				D63FEFD22F45222100012CBB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D63FEFD62F45222100012CBB /* PBXTargetDependency */,
+			);
+			name = macVideoPlayerTests;
+			productName = macVideoPlayerTests;
+			productReference = D63FEFD42F45222100012CBB /* macVideoPlayerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D63FEFDD2F45222100012CBB /* macVideoPlayerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D63FEFEE2F45222100012CBB /* Build configuration list for PBXNativeTarget "macVideoPlayerUITests" */;
+			buildPhases = (
+				D63FEFDA2F45222100012CBB /* Sources */,
+				D63FEFDB2F45222100012CBB /* Frameworks */,
+				D63FEFDC2F45222100012CBB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D63FEFE02F45222100012CBB /* PBXTargetDependency */,
+			);
+			name = macVideoPlayerUITests;
+			productName = macVideoPlayerUITests;
+			productReference = D63FEFDE2F45222100012CBB /* macVideoPlayerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D63FEFBB2F45221D00012CBB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					D63FEFC22F45221D00012CBB = {
+						CreatedOnToolsVersion = 15.0.1;
+					};
+					D63FEFD32F45222100012CBB = {
+						CreatedOnToolsVersion = 15.0.1;
+						TestTargetID = D63FEFC22F45221D00012CBB;
+					};
+					D63FEFDD2F45222100012CBB = {
+						CreatedOnToolsVersion = 15.0.1;
+						TestTargetID = D63FEFC22F45221D00012CBB;
+					};
+				};
+			};
+			buildConfigurationList = D63FEFBE2F45221D00012CBB /* Build configuration list for PBXProject "macVideoPlayer" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D63FEFBA2F45221D00012CBB;
+			productRefGroup = D63FEFC42F45221D00012CBB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D63FEFC22F45221D00012CBB /* macVideoPlayer */,
+				D63FEFD32F45222100012CBB /* macVideoPlayerTests */,
+				D63FEFDD2F45222100012CBB /* macVideoPlayerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D63FEFC12F45221D00012CBB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D63FEFCE2F45222100012CBB /* Preview Assets.xcassets in Resources */,
+				D63FEFCB2F45222100012CBB /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D63FEFD22F45222100012CBB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D63FEFDC2F45222100012CBB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D63FEFBF2F45221D00012CBB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D63FEFF32F45223900012CBB /* VideoEngine.swift in Sources */,
+				D63FEFF62F45225C00012CBB /* VideoPlayerViewModel.swift in Sources */,
+				D63FEFC92F45221D00012CBB /* ContentView.swift in Sources */,
+				D63FEFC72F45221D00012CBB /* macVideoPlayerApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D63FEFD02F45222100012CBB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D63FEFD92F45222100012CBB /* macVideoPlayerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D63FEFDA2F45222100012CBB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D63FEFE32F45222100012CBB /* macVideoPlayerUITests.swift in Sources */,
+				D63FEFE52F45222100012CBB /* macVideoPlayerUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D63FEFD62F45222100012CBB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D63FEFC22F45221D00012CBB /* macVideoPlayer */;
+			targetProxy = D63FEFD52F45222100012CBB /* PBXContainerItemProxy */;
+		};
+		D63FEFE02F45222100012CBB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D63FEFC22F45221D00012CBB /* macVideoPlayer */;
+			targetProxy = D63FEFDF2F45222100012CBB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		D63FEFE62F45222100012CBB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D63FEFE72F45222100012CBB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		D63FEFE92F45222100012CBB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = macVideoPlayer/macVideoPlayer.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"macVideoPlayer/Preview Content\"";
+				DEVELOPMENT_TEAM = K6LJCT8RAA;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mac.macVideoPlayer;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		D63FEFEA2F45222100012CBB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = macVideoPlayer/macVideoPlayer.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"macVideoPlayer/Preview Content\"";
+				DEVELOPMENT_TEAM = K6LJCT8RAA;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mac.macVideoPlayer;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D63FEFEC2F45222100012CBB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = K6LJCT8RAA;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mac.macVideoPlayerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/macVideoPlayer.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/macVideoPlayer";
+			};
+			name = Debug;
+		};
+		D63FEFED2F45222100012CBB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = K6LJCT8RAA;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mac.macVideoPlayerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/macVideoPlayer.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/macVideoPlayer";
+			};
+			name = Release;
+		};
+		D63FEFEF2F45222100012CBB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = K6LJCT8RAA;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mac.macVideoPlayerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = macVideoPlayer;
+			};
+			name = Debug;
+		};
+		D63FEFF02F45222100012CBB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = K6LJCT8RAA;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mac.macVideoPlayerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = macVideoPlayer;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D63FEFBE2F45221D00012CBB /* Build configuration list for PBXProject "macVideoPlayer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D63FEFE62F45222100012CBB /* Debug */,
+				D63FEFE72F45222100012CBB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D63FEFE82F45222100012CBB /* Build configuration list for PBXNativeTarget "macVideoPlayer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D63FEFE92F45222100012CBB /* Debug */,
+				D63FEFEA2F45222100012CBB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D63FEFEB2F45222100012CBB /* Build configuration list for PBXNativeTarget "macVideoPlayerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D63FEFEC2F45222100012CBB /* Debug */,
+				D63FEFED2F45222100012CBB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D63FEFEE2F45222100012CBB /* Build configuration list for PBXNativeTarget "macVideoPlayerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D63FEFEF2F45222100012CBB /* Debug */,
+				D63FEFF02F45222100012CBB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D63FEFBB2F45221D00012CBB /* Project object */;
+}
